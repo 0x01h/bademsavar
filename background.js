@@ -141,6 +141,8 @@ const initialList = [
   "finans365.com",
   ".nethaber.com",
   "risaleajans.com"
+  "shiftdelete.net"
+  "yesilrobot.net"
 ];
 
 function init(initialList) {
